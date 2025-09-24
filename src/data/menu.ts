@@ -8,7 +8,7 @@ export const PROTEINS = [
   { id: "pork", label: "หมู", price: 25, img: "/images/proteins/pork.jpg" },
   { id: "meatball", label: "ลูกชิ้นหมู", price: 22, img: "/images/proteins/meatball.jpg" },
   { id: "pork-liver", label: "ตับหมู", price: 28, img: "/images/proteins/pork-liver.jpg" },
-  { id: "mixed", label: "รวมมิตร", price: 32, img: "/images/proteins/mixed.jpg" },
+  { id: "mixed", label: "ทะเล", price: 32, img: "/images/proteins/mixed.jpg" },
 ] as const;
 export const BROTHS = [
   { id: "clear", label: "น้ำใส", price: 0, img: "/images/broths/clear.jpg" },
